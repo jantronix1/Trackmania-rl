@@ -1,9 +1,7 @@
-TrackMania Reinforcement Learning AI
+TrackMania tekoäly vahvistusoppimisella
 
-A high school final project exploring reinforcement learning in TrackMania Nations Forever.
+Lukion päättötyö, jossa koulutin tekoälyä ajamaan TrackMania Nations Forever -pelin rataa vahvistusoppimisen avulla.
 
-The project uses Python and Stable-Baselines3 (PPO) to train an AI agent to drive a track.
-
-My work included designing the training environment, reward function, track progress calculation, and testing different training configurations. I used an existing PPO implementation and a TMInterface-based telemetry plugin.
+Toteutin Pythonilla harjoitteluympäristön, palkkiofunktion ja radalla etenemisen laskennan sekä testasin erilaisia harjoitteluasetuksia. Mallin kouluttamiseen käytin valmista Stable-Baselines3-kirjaston PPO-toteutusta. Pelitietojen välittämisessä hyödynsin muiden tekemään koodiin perustuvaa TMInterface-lisäosaa.
 
 [Video](https://youtu.be/xTep4u3Y-2Q?si=J616QX32upUFTkjc)
