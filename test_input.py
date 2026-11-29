@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-# Lähteet: Lähdekoodin lähteet.txt
-
 import json
 import math
 import os
